@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quiz App</title>
+
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Quiz App</h1>
+      <h2 class="slogan" id="header-slogan">
+        Test your limits, expand your mind.
+      </h2>
+      <p>Are you ready? Choose your test!</p>
+      <br />
+      <p>
+        <b><i>Note:</i></b> No “second chances”: You must answer questions in
+        the order it appears.
+      </p>
+      <nav>
+        <ul>
+          <li>
+            HTML<input
+              onchange="changeData('htmlQuiz')"
+              type="radio"
+              name="answer"
+              checked
+            />
+          </li>
+          <li>
+            CSS<input
+              onchange="changeData('cssQuiz')"
+              type="radio"
+              name="answer"
+            />
+          </li>
+          <li>
+            JS<input
+              onchange="changeData('jsQuiz')"
+              type="radio"
+              name="answer"
+            />
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="head">
+        <p class="score">Score: <span id="score">0</span></p>
+        <p class="q-num"><span id="q-num">1</span> / 10</p>
+      </section>
+
+      <section class="slider" id="slider"></section>
+
+      <section class="foot">
+        <button onclick="checkAnswer()">Submit Answer</button>
+        <button onclick="nextQuestion('slider')">Next Question</button>
+      </section>
+    </main>
+
+    <footer>
+      <h3 class="slogan" id="footer-slogan">Tap. Think. Triumph.</h3>
+      <p>Copy Rights &copy; Mohammad Ragab</p>
+    </footer>
+
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
